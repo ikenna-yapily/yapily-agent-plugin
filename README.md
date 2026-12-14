@@ -128,3 +128,4 @@ Licensed under the [Apache License, Version 2.0](LICENSE). See
 
 "Yapily" is a trademark of Yapily Ltd. The license doesn't grant permission to use Yapily's trade names,
 trademarks or product names (see section 6 of the License).
+..
